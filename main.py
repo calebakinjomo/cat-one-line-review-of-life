@@ -10,7 +10,7 @@ import os
 
 LINE = (
     "My human quit his job to 'find himself.' "
-    "Four months in, he's found the fridge, the couch, "
+    "Four months in, he's found the fridge, my spot on the couch, "
     "and my food bowl. Still no self."
 )
 
